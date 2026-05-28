@@ -1,4 +1,5 @@
-# 💫 About Me:
+# Hi, I am Kshitiz✌️
+## 💫 About Me:
 🚀 MCA Student | Full-Stack Developer | Java Enthusiast<br><br>Passionate about building web applications and solving real-world problems using Java, React.js, Node.js, and MySQL.<br>Currently exploring backend development, APIs, and scalable software systems.
 
 
