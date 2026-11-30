@@ -30,7 +30,7 @@ MCA graduate (2026) trained in Python, machine learning, deep learning, NLP, Gen
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+
 
 **Generative AI & LLMs**
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
@@ -78,9 +78,6 @@ MCA graduate (2026) trained in Python, machine learning, deep learning, NLP, Gen
 - Generative AI, Google
 - AI Essentials (2026), Canva Design School
 
-## 📌 Projects
-
-Pinned repositories below. <!-- Pin your best 4–6 repos on your profile (Customize your pins), then describe them here. -->
 
 ## 📊 GitHub stats
 
